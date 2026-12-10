@@ -13,7 +13,6 @@ export default function Service(props:ServiceProps) {
     return (
         <View style={styles.card}>
           <Image style={styles.logo} 
-            // source={require('@\\assets\\images\\logo.png')} 
             source={require('@/assets/images/logo.png')} 
             />
             <Text style={styles.titulo}>

@@ -49,5 +49,12 @@ export const produtos: Produto[] = [
         preco: 59.9,
         estoque: 12,
     },
+    {
+        id: 7,
+        nome: "Fone de Ouvido Bluetooth JBL Tune 500BT",
+        categoria: "Acessórios",
+        preco: 159.9,
+        estoque: 2,
+    },
 ];
  

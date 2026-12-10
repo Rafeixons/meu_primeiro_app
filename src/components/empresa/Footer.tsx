@@ -1,9 +1,9 @@
-import {StyleSheet, Text, View} from 'react-native';
+import { StyleSheet, Text } from 'react-native';
 
 export default function Footer() {
     return (
             <Text style={styles.texto}>
-                © 2023 TypeQuest. Todos os direitos reservados.
+                © 2026 FitTech. Todos os direitos reservados.
             </Text>
     );
 }
