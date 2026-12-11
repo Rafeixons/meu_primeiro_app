@@ -4,9 +4,12 @@ export type Produto = {
     categoria: string;
     preco: number;
     estoque: number;
+
 };
- 
+
+
 export const produtos: Produto[] = [
+
     {
         id: 1,
         nome: "Notebook Positivo Motion Q232A",
@@ -56,5 +59,74 @@ export const produtos: Produto[] = [
         preco: 159.9,
         estoque: 2,
     },
+    {
+        id: 8,
+        nome: "Monitor LG UltraWide 29''",
+        categoria: "Monitores",
+        preco: 899.9,
+        estoque: 0,
+    },
+    {
+        id: 9,
+        nome: "Mouse Gamer Redragon Cobra",
+        categoria: "Periféricos",
+        preco: 129.9,
+        estoque: 10,
+    },
+    {
+        id: 10,
+        nome: "Teclado Mecânico HyperX Alloy",
+        categoria: "Periféricos",
+        preco: 349.9,
+        estoque: 6,
+    },
+    {
+        id: 11,
+        nome: "SSD Kingston NV2 1TB",
+        categoria: "Armazenamento",
+        preco: 429.9,
+        estoque: 0,
+    },
+    {
+        id: 12,
+        nome: "HD Externo Seagate 2TB",
+        categoria: "Armazenamento",
+        preco: 379.9,
+        estoque: 7,
+    },
+    {
+        id: 13,
+        nome: "Notebook Dell Inspiron 15",
+        categoria: "Notebooks",
+        preco: 3299.9,
+        estoque: 3,
+    },
+    {
+        id: 14,
+        nome: "Caixa de Som JBL Flip 6",
+        categoria: "Áudio",
+        preco: 599.9,
+        estoque: 4,
+    },
+    {
+        id: 15,
+        nome: "Roteador TP-Link Archer C6",
+        categoria: "Redes",
+        preco: 249.9,
+        estoque: 0,
+    },
+    {
+        id: 16,
+        nome: "Smartwatch Amazfit Bip 5",
+        categoria: "Wearables",
+        preco: 459.9,
+        estoque: 11,
+    },
+    {
+        id: 17,
+        nome: "Tablet Samsung Galaxy Tab A9",
+        categoria: "Tablets",
+        preco: 1199.9,
+        estoque: 0,
+    },
 ];
- 

@@ -11,9 +11,13 @@ export default function HomeScreen() {
         <ScrollView>
             <FlatList
             style={styles.container}
-            data={produtos}
+            data={[...produtos].sort((a, b) => a.preco - b.preco)}
             keyExtractor={(item) => item.id.toString()}
-            renderItem={({ item }) => <CardProduto produto={item} />}
+            renderItem={({ item }) => <CardProduto produto={item} 
+            />}
+
+            
+
 
             ListHeaderComponent={
                 <View>
@@ -27,6 +31,10 @@ export default function HomeScreen() {
 
                     <Text style={styles.subtitulo}>
                         Produtos cadastrados: {produtos.length}
+                    </Text>
+
+                    <Text style={styles.subtitulo}>
+                        Produtos disponíveis = {produtos.filter((produto) => produto.estoque > 0).map((produto) => produto.nome).join(", ")}
                     </Text>
                 </View>
             }
@@ -56,6 +64,7 @@ const styles = StyleSheet.create({
     container: {
         flex: 1,
         backgroundColor: "#F1F5F9",
+        padding: 20,
     },
     conteudo: {
         padding: 20,
